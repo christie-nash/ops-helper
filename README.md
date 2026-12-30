@@ -8,4 +8,4 @@ See `docs/` for notes on routine maintenance tasks.
 
 ## Maintenance
 
-Routine checks are documented in the runbook and run weekly.
+Routine checks are documented in the runbook and run weekly. A weekly summary is posted to the team channel.
