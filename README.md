@@ -1,7 +1,5 @@
-# ops-helper
 
-Operational helper scripts for the lab workspace.
 
-## Usage
+## Maintenance
 
-See `docs/` for notes on routine maintenance tasks.
+Routine checks are documented in the runbook.
